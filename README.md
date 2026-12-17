@@ -1,5 +1,5 @@
 <h1 align="center">Bem-vindo(a) ao meu GitHub!</h1>
-<p Align="justify">Olá, meu nome é Átila e sou um desenvolvedor apaixonado por tecnologia. Meu foco atual de estudo é em BackEnd, mas também tenho experiência em Analise de dados e Geoprocessamento.</p>
+<p Align="justify">Desenvolvedor FullStack apaixonado por tecnologia, com experiência em Backend, desenvolvimento web, análise de dados e geoprocessamento. Atualmente, estou expandindo meus conhecimentos em Java, Next.js, Docker e outras stacks de mercado, por meio de projetos pessoais e demandas profissionais. Sou movido pela vontade de aprender continuamente e aprimorar minhas habilidades. Nas horas vagas, dedico-me ao desenvolvimento de jogos utilizando Godot e explorando o universo do GameDev.</p>
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" style="height: 300px;" align="right">
 
 - 💻 **Back-End** Developer 
